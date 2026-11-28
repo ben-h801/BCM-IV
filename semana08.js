@@ -272,5 +272,410 @@ window.datosSemana8 = {
             "explicacion": "A diferencia del músculo esquelético (donde existe acoplamiento mecánico directo), el miocardio depende de la liberación de calcio inducida por calcio (CICR): el ingreso de $Ca^{2+}$ extracelular a través de canales tipo L en los túbulos T durante la fase 2 se une a los canales receptores de rianodina tipo 2 (RyR2) del retículo sarcoplásmico y libera una gran cantidad de $Ca^{2+}$ hacia el citosol."
         }
     ]
+},
+{
+    idExamen: "e3",
+    preguntas: [
+        {
+            "id": "p1",
+            "pregunta": "En el ciclo cardíaco, ¿qué relación de presiones determina el comportamiento de las válvulas cardíacas durante la fase de contracción isovolumétrica ventricular?",
+            "opciones": [
+                "Durante la contracción isovolumétrica ambas válvulas semilunares permanecen abiertas, permitiendo la eyección rápida mientras las válvulas auriculoventriculares se cierran.",
+                "Durante la relajación isovolumétrica la presión ventricular cae bajo la presión auricular, provocando la apertura de las válvulas auriculoventriculares y el segundo ruido.",
+                "Durante la contracción isovolumétrica la presión ventricular supera la auricular cerrando las válvulas AV, pero aún no vence la presión aórtica para abrir las semilunares.",
+                "Durante la sístole auricular el cierre brusco de las válvulas aórtica y pulmonar genera el primer ruido cardíaco, impulsando el ochenta por ciento del llenado ventricular."
+            ],
+            "respuesta": 2,
+            "puntaje": 4,
+            "explicacion": "Al iniciarse la sístole ventricular, la presión intraventricular excede de inmediato la auricular cerrando las válvulas mitral y tricúspide ($S_1$), pero el volumen permanece constante hasta superar la presión de salida arterial."
+        },
+        {
+            "id": "p2",
+            "pregunta": "Al analizar el asa presión-volumen del ventrículo izquierdo, ¿cómo se modifica el ciclo cuando se incrementa de manera aislada la poscarga (presión aórtica)?",
+            "opciones": [
+                "Un aumento aislado de la poscarga eleva la presión necesaria para abrir la válvula aórtica, acortando la eyección y aumentando el volumen telesistólico al caer el volumen latido.",
+                "Un incremento aislado de la precarga desplaza la relación presión-volumen telesistólica hacia arriba y a la izquierda, reduciendo el volumen telediastólico y el volumen latido.",
+                "La estimulación simpática inotrópica positiva disminuye la pendiente de la relación presión-volumen telesistólica, incrementando el volumen telesistólico y la presión auricular.",
+                "Una reducción aguda del retorno venoso incrementa el estiramiento de los sarcómeros al final de la diástole, elevando la fuerza contráctil mediante la ley de Frank-Starling."
+            ],
+            "respuesta": 0,
+            "puntaje": 5,
+            "explicacion": "Al aumentar la resistencia arterial o presión aórtica, el ventrículo debe generar mayor presión isovolumétrica antes de abrir la válvula aórtica, expulsando menos sangre y reteniendo un mayor volumen telesistólico."
+        },
+        {
+            "id": "p3",
+            "pregunta": "En el potencial de acción de respuesta rápida de los miocitos contráctiles ventriculares, ¿qué mecanismo iónico origina la fase de meseta (fase 2) y cuál es su función fisiológica?",
+            "opciones": [
+                "La fase de meseta depende de la apertura sostenida de canales rápidos de sodio regulados por voltaje, lo que acorta el período refractario absoluto y favorece la tetanización.",
+                "La fase de meseta resulta de la salida masiva de calcio por intercambiadores electrogénicos, manteniendo el potencial en $-90\\text{ mV}$ hasta que se activa la bomba de protones.",
+                "La fase de meseta se produce por el cierre completo de todos los canales de potasio y calcio, permitiendo que la contracción ventricular ocurra después de finalizar la repolarización.",
+                "La fase de meseta refleja el equilibrio entre entrada de $Ca^{2+}$ tipo L y salida de $K^+$, prolongando el período refractario absoluto para evitar la tetanización miocárdica."
+            ],
+            "respuesta": 3,
+            "puntaje": 5,
+            "explicacion": "La entrada lenta de $Ca^{2+}$ por canales tipo L se equilibra con la salida de $K^+$ a través de rectificadores tardíos, acoplando la excitación a la contracción y asegurando que el músculo se relaje antes del siguiente latido."
+        },
+        {
+            "id": "p4",
+            "pregunta": "Respecto al automatismo del nodo sinoauricular y su regulación autonómica, ¿qué corriente iónica inicia la despolarización diastólica espontánea (fase 4) y cómo la modula el sistema simpático?",
+            "opciones": [
+                "La acetilcolina activa receptores muscarínicos $M_2$ elevando el AMPc intracelular, lo que acelera la corriente marcapasos $I_f$ y aumenta la pendiente de despolarización fase 4.",
+                "La corriente marcapasos $I_f$ ingresa $Na^+$ al hiperpolarizarse la membrana en fase 4, y la noradrenalina vía $\\beta_1$ eleva el AMPc acelerando la pendiente hacia el umbral.",
+                "El potencial de acción del nodo sinoauricular presenta una fase 0 rápida mediada por canales rápidos de sodio, seguida por una meseta prolongada regulada por receptores $\\alpha_1$.",
+                "La estimulación vagal abre canales de calcio tipo T en las células marcapasos nodales, despolarizando el potencial diastólico máximo y aumentando la frecuencia cardíaca basal."
+            ],
+            "respuesta": 1,
+            "puntaje": 5,
+            "explicacion": "Los canales HCN activados por hiperpolarización conducen la corriente funny ($I_f$) de entrada de $Na^+$; la estimulación $\\beta_1$-adrenérgica aumenta el AMPc, facilitando la apertura de $I_f$ y canales $Ca^{2+}$ tipo T/L."
+        },
+        {
+            "id": "p5",
+            "pregunta": "En la interpretación fisiológica del electrocardiograma (ECG) normal, ¿qué evento eléctrico representa el intervalo PR y cuál es su importancia hemodinámica?",
+            "opciones": [
+                "El intervalo PR representa la repolarización completa de los ventrículos, por lo que su prolongación indica una aceleración anormal de la conducción a través del haz de His.",
+                "La onda T corresponde a la despolarización del tabique interventricular, mientras el segmento ST registra la contracción auricular previa al cierre de la válvula tricúspide.",
+                "El intervalo PR incluye la despolarización auricular y el retraso en el nodo AV, permitiendo que las aurículas completen el llenado ventricular antes de la sístole.",
+                "El complejo QRS refleja el inicio de la relajación isovolumétrica ventricular, y su duración normal supera los doscientos milisegundos gracias a las fibras de Purkinje."
+            ],
+            "respuesta": 2,
+            "puntaje": 4,
+            "explicacion": "El intervalo PR ($0.12$ a $0.20\\text{ s}$) abarca desde el inicio de la onda P hasta el inicio del QRS, reflejando principalmente el retardo fisiológico nodal AV indispensable para la contribución auricular al llenado."
+        },
+        {
+            "id": "p6",
+            "pregunta": "Desde el punto de vista de la hemodinámica cardiovascular, ¿qué segmento vascular aporta la mayor resistencia al flujo sanguíneo sistémico y cómo influye la disposición de los órganos?",
+            "opciones": [
+                "Las arteriolas representan el principal sitio de resistencia vascular sistémica, y la disposición en paralelo de los lechos orgánicos reduce la resistencia periférica total.",
+                "Los capilares sistémicos concentran más del ochenta por ciento de la resistencia vascular total, debido a que su pequeña área transversal eleva la velocidad lineal sanguínea.",
+                "La disposición en paralelo de las circulaciones renal y esplácnica hace que la resistencia total equivalga a la suma aritmética directa de todas las resistencias individuales.",
+                "Según la ley de Poiseuille, reducir a la mitad el radio de una arteriola duplica la resistencia al flujo sanguíneo, manteniendo constante el gasto cardíaco sin ajustar presión."
+            ],
+            "respuesta": 0,
+            "puntaje": 4,
+            "explicacion": "Las arteriolas poseen paredes ricas en músculo liso con radio regulable que provocan la mayor caída de presión; al estar los órganos conectados en paralelo ($1/R_T = \\sum 1/R_i$), la resistencia global es menor que la de cualquier lecho aislado."
+        },
+        {
+            "id": "p7",
+            "pregunta": "En el registro de la curva de presión auricular derecha y del pulso venoso yugular, ¿qué eventos mecánicos explican las ondas positivas $a$, $c$ y $v$?",
+            "opciones": [
+                "La onda $a$ del pulso venoso yugular aparece durante la relajación isovolumétrica al abrirse la válvula tricúspide, mientras la onda $v$ refleja la sístole auricular derecha.",
+                "El descenso $x$ ocurre por el llenado pasivo rápido del ventrículo derecho en diástole temprana, mientras el descenso $y$ se debe al abombamiento sistólico de la válvula mitral.",
+                "La onda $c$ se origina por la apertura de las válvulas semilunares aórtica y pulmonar, provocando una caída brusca de la presión en la aurícula derecha durante la eyección.",
+                "La onda $a$ refleja la sístole auricular, la onda $c$ el abombamiento tricuspídeo en contracción isovolumétrica y la onda $v$ el llenado auricular con la válvula AV cerrada."
+            ],
+            "respuesta": 3,
+            "puntaje": 4,
+            "explicacion": "La contracción auricular eleva la presión (onda $a$), el cierre y protrusión de la tricúspide genera la onda $c$, y la acumulación de sangre venosa contra la válvula cerrada produce la onda $v$ antes de abrirse en diástole."
+        },
+        {
+            "id": "p8",
+            "pregunta": "En el análisis del equilibrio ácido-base y su repercusión cardiovascular, ¿cómo afecta una acidosis aguda a la función contráctil del miocardio y qué perfil define a una acidosis respiratoria?",
+            "opciones": [
+                "Una caída primaria de $[HCO_3^-]$ con pH arterial de $7.25$ y descenso compensatorio de $P_aCO_2$ define una acidosis respiratoria aguda, aumentando el inotropismo miocárdico.",
+                "La acidosis aguda reduce la contractilidad cardíaca al competir los $H^+$ con el $Ca^{2+}$ en la troponina C, y en acidosis respiratoria primaria se elevan $P_aCO_2$ y $[HCO_3^-]$.",
+                "Según la ecuación de Henderson-Hasselbalch, elevar simultáneamente la $P_aCO_2$ y reducir el bicarbonato plasmático alcaliniza la sangre arterial por encima de un pH de $7.55$.",
+                "En la acidosis metabólica no compensada el pH desciende por acumulación primaria de $P_aCO_2$ alveolar, lo que potencia la unión de calcio al retículo sarcoplásmico cardíaco."
+            ],
+            "respuesta": 1,
+            "puntaje": 5,
+            "explicacion": "Los protones desplazan al calcio de sus sitios de unión en la troponina C reduciendo la fuerza contráctil; en la acidosis respiratoria el trastorno primario es la retención de $CO_2$ con aumento secundario de bicarbonato."
+        },
+        {
+            "id": "p9",
+            "pregunta": "Ante una hipoventilación alveolar sostenida que eleva crónicamente la $P_aCO_2$ arterial, ¿qué mecanismos tubulares ejecuta el riñón para compensar el trastorno ácido-base?",
+            "opciones": [
+                "Los túbulos renales incrementan la secreción de $H^+$ y la amoniogénesis excretando $NH_4^+$, lo que permite reabsorber todo el $HCO_3^-$ filtrado y añadir nuevo $HCO_3^-$ al plasma.",
+                "Las células intercaladas tipo B del túbulo colector aumentan la secreción neta de bicarbonato hacia la orina, reduciendo la concentración plasmática de $HCO_3^-$ bajo $18\\text{ mEq/L}$.",
+                "El túbulo contorneado proximal inhibe la anhidrasa carbónica luminal para excretar bicarbonato intacto en la orina, elevando la acidez titulable hasta normalizar la $P_aCO_2$.",
+                "La compensación renal de la hipercapnia crónica se completa en menos de quince minutos mediante hiperventilación alveolar, sin modificar la excreción urinaria de amonio."
+            ],
+            "respuesta": 0,
+            "puntaje": 5,
+            "explicacion": "Frente a la hipercapnia sostenida, el riñón aumenta los intercambiadores $Na^+/H^+$, las bombas $H^+$-ATPasa y la síntesis de glutamina a $NH_4^+$, elevando el bicarbonato plasmático para normalizar el pH."
+        },
+        {
+            "id": "p10",
+            "pregunta": "Al comparar una alcalosis respiratoria primaria con una alcalosis metabólica primaria, ¿qué diferencias caracterizan sus alteraciones gasométricas y respuestas compensatorias?",
+            "opciones": [
+                "La hiperventilación alveolar eleva la $P_aCO_2$ por encima de $55\\text{ mmHg}$ causando alcalosis respiratoria, compensada mediante hiperventilación secundaria de los cuerpos carotídeos.",
+                "La pérdida prolongada de jugo gástrico ácido genera acidosis metabólica con caída de $[HCO_3^-]$, compensada por el riñón mediante excreción acelerada de protones y amonio.",
+                "La hiperventilación reduce la $P_aCO_2$ causando alcalosis respiratoria con excreción renal de $HCO_3^-$, mientras la alcalosis metabólica eleva $[HCO_3^-]$ e induce hipoventilación.",
+                "En ambos tipos de alcalosis el pH arterial desciende bajo $7.30$ y el riñón responde reteniendo bicarbonato filtrado mientras suprime por completo la secreción tubular de potasio."
+            ],
+            "respuesta": 2,
+            "puntaje": 4,
+            "explicacion": "En la alcalosis respiratoria cae primariamente la $P_aCO_2$ y el riñón excreta bicarbonato; en la alcalosis metabólica sube el $[HCO_3^-]$ y el centro respiratorio disminuye la ventilación para retener $CO_2$."
+        }
+    ]
+},
+{
+    idExamen: "e4",
+    preguntas: [
+        {
+            "id": "p1",
+            "pregunta": "Durante el ciclo cardíaco, ¿qué relación de presiones gobierna el estado de las válvulas cardíacas a lo largo de la fase de relajación isovolumétrica ventricular?",
+            "opciones": [
+                "La válvula aórtica se cierra al caer la presión ventricular bajo la aórtica, manteniendo cerradas las válvulas AV hasta que la presión ventricular cae bajo la auricular.",
+                "Las válvulas auriculoventriculares se abren inmediatamente al finalizar la eyección máxima, permitiendo el llenado rápido mientras la válvula aórtica permanece aún abierta.",
+                "La presión intraventricular desciende por debajo de la auricular al inicio de la diástole, cerrando las válvulas semilunares y generando el primer ruido cardíaco audible.",
+                "El volumen ventricular aumenta progresivamente durante la relajación isovolumétrica debido al retroceso elástico del miocardio, abriendo las válvulas AV antes del cierre aórtico."
+            ],
+            "respuesta": 0,
+            "puntaje": 4,
+            "explicacion": "Cuando la presión ventricular cae por debajo de la aórtica, la válvula aórtica se cierra ($S_2$). Todas las válvulas permanecen cerradas mientras el ventrículo se relaja a volumen constante, hasta que su presión desciende bajo la auricular y abre las válvulas AV."
+        },
+        {
+            "id": "p2",
+            "pregunta": "Respecto al origen hemodinámico de los ruidos cardíacos diastólicos, ¿qué eventos mecánicos explican la aparición del tercer ruido ($S_3$) y del cuarto ruido ($S_4$)?",
+            "opciones": [
+                "El tercer ruido cardíaco ocurre al final de la eyección sistólica por turbulencia en la raíz aórtica, mientras el cuarto ruido refleja el cierre tardío de la válvula pulmonar.",
+                "El cuarto ruido cardíaco aparece durante el llenado pasivo inicial en ventrículos hiperdistensibles, mientras el tercer ruido se origina en la fase de relajación isovolumétrica.",
+                "El tercer ruido cardíaco se asocia a la desaceleración sanguínea durante el llenado rápido temprano, y el cuarto ruido refleja la sístole auricular contra un ventrículo rígido.",
+                "Ambos ruidos fisiológicos ocurren durante la contracción isovolumétrica ventricular, indicando el tensado brusco de las cuerdas tendinosas y de los músculos papilares mitrales."
+            ],
+            "respuesta": 2,
+            "puntaje": 4,
+            "explicacion": "El $S_3$ se produce por la oscilación de la sangre y las paredes ventriculares al frenarse el llenado rápido en diástole temprana; el $S_4$ ocurre justo antes de $S_1$ cuando la contracción auricular impulsa sangre hacia un ventrículo con baja distensibilidad."
+        },
+        {
+            "id": "p3",
+            "pregunta": "Al comparar las variables que regulan el desempeño de las cámaras ventriculares en el asa presión-volumen, ¿cómo modifican el ciclo un aumento aislado de la precarga frente a un estímulo inotrópico positivo?",
+            "opciones": [
+                "El aumento aislado de la precarga incrementa el volumen telesistólico y reduce la fracción de eyección, sin modificar la longitud inicial de los sarcómeros al final de la diástole.",
+                "Un incremento aislado de la precarga eleva el volumen telediastólico y el volumen latido por Frank-Starling, mientras un inotrópico positivo reduce el volumen telesistólico.",
+                "La estimulación inotrópica positiva desplaza la relación presión-volumen telesistólica hacia abajo y a la derecha, aumentando el volumen telesistólico y reduciendo el gasto cardíaco.",
+                "El mecanismo de Frank-Starling depende de un incremento previo en la concentración plasmática de adrenalina, sin relación directa con el estiramiento diastólico de las miofibrillas."
+            ],
+            "respuesta": 1,
+            "puntaje": 5,
+            "explicacion": "Una mayor precarga estira los sarcómeros al final de la diástole (mayor $VTD$) y aumenta la fuerza contráctil intrínseca (Frank-Starling), elevando el volumen latido con escaso cambio del $VTS$; en cambio, un inotrópico positivo aumenta la pendiente telesistólica y vacía más el ventrículo (menor $VTS$)."
+        },
+        {
+            "id": "p4",
+            "pregunta": "En la electrofisiología de las células marcapasos del nodo sinoauricular (potencial de acción de respuesta lenta), ¿qué características iónicas distinguen su fase 0 y su potencial diastólico máximo?",
+            "opciones": [
+                "La despolarización rápida fase 0 depende de canales rápidos de sodio sensibles a tetrodotoxina, mientras el potencial de reposo se estabiliza en $-90\\text{ mV}$ por canales $I_{K1}$.",
+                "La fase 0 nodal presenta una meseta prolongada mediada por intercambiadores $Na^+/Ca^{2+}$, seguida por una repolarización rápida impulsada por entrada neta de iones cloruro.",
+                "Las células nodales carecen de canales de potasio rectificadores tardíos, por lo que su repolarización depende exclusivamente de la activación de la bomba $Na^+/K^+$-ATPasa.",
+                "La fase 0 depende de canales lentos de $Ca^{2+}$ tipo L con ascenso gradual, y la escasa conductancia $I_{K1}$ mantiene un potencial diastólico máximo menos negativo de $-60\\text{ mV}$."
+            ],
+            "respuesta": 3,
+            "puntaje": 5,
+            "explicacion": "Las células nodales carecen de corriente rectificadora de entrada $I_{K1}$, lo que sitúa su potencial diastólico máximo cerca de $-60\\text{ mV}$ (inactivando los canales rápidos de $Na^+$). Por ello, la fase 0 es lenta y depende de la apertura de canales de $Ca^{2+}$ tipo L."
+        },
+        {
+            "id": "p5",
+            "pregunta": "¿Qué mecanismo celular media el efecto dromotrópico negativo del sistema nervioso parasimpático sobre la velocidad de conducción en el nodo auriculoventricular (AV)?",
+            "opciones": [
+                "La estimulación vagal activa receptores $M_2$ abriendo canales $I_{K,ACh}$ e inhibiendo $I_{Ca,L}$, lo que hiperpolariza las células nodales AV y prolonga el intervalo PR del ECG.",
+                "La noradrenalina activa receptores $\\alpha_1$ en el nodo auriculoventricular cerrando canales de calcio tipo L, lo que retrasa la conducción eléctrica y ensancha el complejo QRS.",
+                "La acetilcolina eleva el AMPc en el nodo AV facilitando la apertura de canales rápidos de sodio, lo que acelera la velocidad de conducción auriculoventricular y acorta el PR.",
+                "El sistema simpático prolonga el retraso fisiológico en el nodo auriculoventricular mediante receptores $\\beta_2$, impidiendo que los ventrículos se contraigan antes de llenarse."
+            ],
+            "respuesta": 0,
+            "puntaje": 4,
+            "explicacion": "La acetilcolina liberada por el vago actúa sobre receptores $M_2$ acoplados a $G_i$: la subunidad $\\beta\\gamma$ abre canales de potasio $I_{K,ACh}$ (hiperpolarizando la membrana) y la caída de AMPc reduce la corriente $I_{Ca,L}$, enlenteciendo la conducción nodal AV."
+        },
+        {
+            "id": "p6",
+            "pregunta": "Durante el acoplamiento excitación-contracción en el miocito contráctil ventricular, ¿cómo se desencadena el incremento citosólico de calcio que activa los filamentos contráctiles?",
+            "opciones": [
+                "El acoplamiento mecánico directo entre el receptor de dihidropiridina y RyR2 libera calcio sarcoplásmico sin requerir entrada de $Ca^{2+}$ extracelular durante la fase de meseta.",
+                "La entrada de $Ca^{2+}$ por canales tipo L de los túbulos T activa los receptores RyR2 del retículo sarcoplásmico, liberando más $Ca^{2+}$ hacia la troponina C para la contracción.",
+                "El calcio que inicia la contracción ventricular proviene en su totalidad de la entrada transmembrana durante la fase 0, sin participación significativa del retículo sarcoplásmico.",
+                "La unión de $Ca^{2+}$ a la calmodulina endotelial fosforila directamente las cadenas ligeras de miosina cardíaca, desencadenando el ciclo de puentes cruzados en el sarcómero."
+            ],
+            "respuesta": 1,
+            "puntaje": 5,
+            "explicacion": "A diferencia del músculo esquelético, el miocardio requiere la entrada de $Ca^{2+}$ extracelular por canales tipo L (DHPR) durante la meseta para inducir la apertura de los canales RyR2 del retículo sarcoplásmico (liberación de calcio inducida por calcio)."
+        },
+        {
+            "id": "p7",
+            "pregunta": "¿Qué mecanismos moleculares regulan la velocidad de relajación ventricular durante la diástole (efecto lusitrópico positivo) tras la estimulación $\\beta_1$-adrenérgica?",
+            "opciones": [
+                "La relajación diastólica ocurre cuando el fosfolambano desfosforilado acelera la bomba SERCA-2, mientras el intercambiador $Na^+/Ca^{2+}$ introduce calcio al citosol en diástole.",
+                "La bomba SERCA-2 extruye calcio directamente hacia el espacio extracelular a través del sarcolema, mientras los canales RyR2 recapturan el resto hacia el retículo sarcoplásmico.",
+                "La fosforilación del fosfolambano por PKA desinhibe la bomba SERCA-2 acelerando la recaptación sarcoplásmica de $Ca^{2+}$, junto con su extrusión sarcolemal vía intercambiador NCX.",
+                "El bloqueo de la bomba $Na^+/K^+$-ATPasa acelera el intercambiador $Na^+/Ca^{2+}$ hacia afuera, reduciendo el calcio del retículo sarcoplásmico y acelerando la relajación."
+            ],
+            "respuesta": 2,
+            "puntaje": 4,
+            "explicacion": "En estado basal, el fosfolambano frena a la bomba SERCA-2. Al activarse la vía $\\beta_1$-AMPc-PKA, la fosforilación del fosfolambano libera a SERCA-2 para secuestrar rápidamente $Ca^{2+}$ hacia el retículo sarcoplásmico, mientras el intercambiador $Na^+/Ca^{2+}$ (NCX) expulsa el calcio que ingresó durante la meseta."
+        },
+        {
+            "id": "p8",
+            "pregunta": "Aplicando el principio de Fick para la determinación hemodinámica del gasto cardíaco, ¿qué valor corresponde a un sujeto con un consumo de oxígeno de $250\\text{ mL/min}$?",
+            "opciones": [
+                "El gasto cardíaco equivale al producto entre el consumo sistémico de oxígeno y la diferencia arteriovenosa de $O_2$, aumentando cuando se reduce la extracción tisular periférica.",
+                "Según el principio de Fick, con consumo de $O_2$ de $250\\text{ mL/min}$ y contenidos arterial y venoso de $200$ y $150\\text{ mL/L}$, el gasto cardíaco resultante es de $5.0\\text{ L/min}$.",
+                "El principio de Fick establece que el gasto cardíaco es inversamente proporcional al consumo metabólico de oxígeno, disminuyendo cuando aumenta la diferencia arteriovenosa.",
+                "Con una diferencia arteriovenosa de oxígeno de $50\\text{ mL/L}$ y un consumo basal de $250\\text{ mL/min}$, el gasto cardíaco alcanza $12.5\\text{ L/min}$ al multiplicarse ambos valores."
+            ],
+            "respuesta": 1,
+            "puntaje": 4,
+            "explicacion": "De acuerdo con el principio de conservación de masa de Fick, $\\dot{Q} = \\frac{\\dot{V}O_2}{C_aO_2 - C_vO_2}$. Con $\\dot{V}O_2 = 250\\text{ mL/min}$ y una extracción arteriovenosa de $200 - 150 = 50\\text{ mL/L}$, el gasto cardíaco es $250 / 50 = 5.0\\text{ L/min}$."
+        },
+        {
+            "id": "p9",
+            "pregunta": "Un paciente presenta una gasometría arterial con $pH = 7.25$, $P_aCO_2 = 26\\text{ mmHg}$ y $[HCO_3^-] = 11\\text{ mEq/L}$. De acuerdo con la ecuación de Henderson-Hasselbalch, ¿qué trastorno ácido-base padece?",
+            "opciones": [
+                "Corresponde a una acidosis respiratoria aguda no compensada, puesto que la caída primaria del bicarbonato plasmático estimula a los quimiorreceptores centrales a retener $CO_2$.",
+                "Representa una alcalosis metabólica compensada por hiperventilación alveolar, ya que el descenso simultáneo de $[HCO_3^-]$ y $P_aCO_2$ eleva el cociente de Henderson-Hasselbalch.",
+                "Indica una acidosis mixta respiratoria y metabólica descompensada, debido a que la $P_aCO_2$ de $26\\text{ mmHg}$ agrava el descenso del pH generado por la pérdida de bicarbonato.",
+                "Corresponde a una acidosis metabólica parcialmente compensada, donde la caída primaria de $[HCO_3^-]$ a $11\\text{ mEq/L}$ induce hiperventilación que baja $P_aCO_2$ a $26\\text{ mmHg}$."
+            ],
+            "respuesta": 3,
+            "puntaje": 5,
+            "explicacion": "Un $pH$ de $7.25$ indica acidemia. Como el $[HCO_3^-]$ está marcadamente reducido ($11\\text{ mEq/L}$, trastorno metabólico primario) y la $P_aCO_2$ descendió compensatoriamente por debajo de $40\\text{ mmHg}$ ($26\\text{ mmHg}$) sin normalizar aún el $pH$, se trata de una acidosis metabólica parcialmente compensada."
+        },
+        {
+            "id": "p10",
+            "pregunta": "En la regulación renal del equilibrio ácido-base, ¿qué diferencia funcional distingue la reabsorción del bicarbonato filtrado frente a la generación de bicarbonato nuevo?",
+            "opciones": [
+                "La reabsorción de $HCO_3^-$ en el túbulo proximal exige anhidrasa carbónica luminal y citosólica, mientras las células intercaladas tipo A generan nuevo $HCO_3^-$ excretando $H_2PO_4^-$.",
+                "El bicarbonato filtrado cruza intacto la membrana apical del túbulo proximal mediante canales aniónicos, sin requerir secreción de protones ni actividad de anhidrasa carbónica.",
+                "Las células intercaladas tipo B secretan protones hacia la luz del túbulo colector mediante bombas $H^+$-ATPasa apicales, reabsorbiendo bicarbonato durante la alcalosis crónica.",
+                "La excreción de $H^+$ unido a fosfato dibásico ($HPO_4^{2-}$) recupera únicamente el bicarbonato filtrado en el glomérulo, sin aportar bicarbonato nuevo hacia la sangre peritubular."
+            ],
+            "respuesta": 0,
+            "puntaje": 5,
+            "explicacion": "El $HCO_3^-$ filtrado no cruza directamente la membrana apical proximal; se combina con $H^+$ secretados formando $CO_2$ y $H_2O$ vía anhidrasa carbónica IV luminal y se regenera dentro de la célula vía anhidrasa carbónica II. En cambio, cuando los $H^+$ secretados en el colector amortiguan fosfato ($HPO_4^{2-} \\rightarrow H_2PO_4^-$) o $NH_3$, se añade $HCO_3^-$ nuevo al plasma."
+        }
+    ]
+},
+{
+    idExamen: "e5",
+    preguntas: [
+        {
+            "id": "p1",
+            "pregunta": "En relación con la sobrecarga hemodinámica de las cámaras cardíacas por valvulopatías crónicas, ¿qué respuesta estructural desencadena la estenosis aórtica frente a una lesión de volumen?",
+            "opciones": [
+                "La estenosis aórtica impone sobrecarga crónica de presión que induce hipertrofia concéntrica con sarcómeros en paralelo, normalizando el estrés parietal según Laplace.",
+                "La insuficiencia mitral genera sobrecarga crónica de presión que induce hipertrofia concéntrica con sarcómeros en serie, reduciendo el volumen telediastólico basal.",
+                "La estenosis mitral provoca sobrecarga crónica de volumen en el ventrículo izquierdo, desencadenando hipertrofia excéntrica y aumento de la fracción de eyección.",
+                "La insuficiencia aórtica produce sobrecarga crónica de presión durante la diástole, estimulando el engrosamiento parietal sin modificar el diámetro de la cámara."
+            ],
+            "respuesta": 0,
+            "puntaje": 4,
+            "explicacion": "La estenosis aórtica eleva crónicamente la poscarga ventricular; para compensar el aumento de presión sistólica y reducir el estrés parietal ($\\sigma = P \\cdot r / 2h$), los miocitos añaden sarcómeros en paralelo engrosando la pared (hipertrofia concéntrica)."
+        },
+        {
+            "id": "p2",
+            "pregunta": "De acuerdo con la mecánica de las cámaras ventriculares y la ley de Laplace aplicada al corazón, ¿cómo influye la geometría ventricular sobre el consumo de oxígeno y la fracción de eyección?",
+            "opciones": [
+                "El aumento del radio ventricular durante la dilatación miocárdica disminuye la tensión parietal sistólica, reduciendo el consumo miocárdico de oxígeno en reposo.",
+                "La fracción de eyección equivale al cociente entre volumen telediastólico y gasto cardíaco, aumentando cuando se eleva bruscamente la resistencia vascular periférica.",
+                "Según la ley de Laplace, la dilatación ventricular eleva el estrés parietal y el consumo de oxígeno, mientras la fracción de eyección mide la razón entre VL y VTD.",
+                "El engrosamiento concéntrico de la pared ventricular incrementa la tensión parietal por unidad de área, disminuyendo la fracción de eyección bajo el cuarenta por ciento."
+            ],
+            "respuesta": 2,
+            "puntaje": 4,
+            "explicacion": "Al dilatarse el ventrículo aumenta su radio ($r$), elevando la tensión parietal ($\\sigma = P \\cdot r / 2h$) y el gasto energético miocárdico; por su parte, la fracción de eyección ($FE = VL / VTD$) cuantifica la proporción de sangre expulsada en cada sístole."
+        },
+        {
+            "id": "p3",
+            "pregunta": "Durante la diástole ventricular, ¿cómo se distribuye el llenado de las cámaras ventriculares entre sus distintas subfases y qué ocurre cuando aumenta la frecuencia cardíaca?",
+            "opciones": [
+                "La contracción auricular aporta cerca del ochenta por ciento del llenado ventricular en reposo, volviéndose prescindible durante el ejercicio físico de alta intensidad.",
+                "El llenado ventricular rápido aporta la mayor fracción del volumen en reposo, mientras la sístole auricular cobra relevancia crítica cuando la taquicardia acorta la diástole.",
+                "La fase de diástasis representa el período de mayor velocidad de flujo transvalvular mitral, impulsado por la contracción isovolumétrica de la aurícula izquierda.",
+                "Durante la taquicardia sinusal intensa se prolonga la fase de llenado pasivo lento, permitiendo que los ventrículos mantengan su precarga sin contribución auricular."
+            ],
+            "respuesta": 1,
+            "puntaje": 4,
+            "explicacion": "En reposo, cerca del 80% del llenado ocurre pasivamente al abrirse las válvulas AV (llenado rápido y diástasis) y la sístole auricular aporta el 20% restante; al aumentar la frecuencia cardíaca se acorta sobre todo la diástasis y la patada auricular resulta esencial."
+        },
+        {
+            "id": "p4",
+            "pregunta": "En la electrocardiografía vectorial, ¿qué secuencia anatómica de despolarización ventricular origina las deflexiones $q$, $R$ y $s$ del complejo QRS en las derivaciones precordiales izquierdas?",
+            "opciones": [
+                "La onda q septal refleja la activación inicial del tabique de derecha a izquierda, mientras la onda R alta representa la despolarización tardía de la base pulmonar.",
+                "La despolarización ventricular avanza desde el epicardio hacia el endocardio en todo el espesor parietal, originando una onda R negativa en derivaciones precordiales.",
+                "La onda s final en derivaciones izquierdas corresponde a la activación inicial del tabique interventricular, seguida por la despolarización del ápex y la pared libre.",
+                "La onda q septal refleja la activación del tabique de izquierda a derecha, la onda R alta la despolarización de la masa ventricular y la onda s las regiones basales."
+            ],
+            "respuesta": 3,
+            "puntaje": 5,
+            "explicacion": "La activación ventricular comienza en el lado izquierdo del tabique (vector hacia la derecha, onda q en $V_5$-$V_6$), continúa con la gran masa del ventrículo izquierdo de endocardio a epicardio (onda R alta) y finaliza en las bases (vector hacia arriba, onda s)."
+        },
+        {
+            "id": "p5",
+            "pregunta": "¿Por qué en un electrocardiograma normal la onda T de repolarización ventricular presenta la misma polaridad (concordancia) que la deflexión principal del complejo QRS?",
+            "opciones": [
+                "La onda T presenta igual polaridad que el QRS porque la repolarización avanza de epicardio a endocardio, en sentido inverso a la onda de despolarización ventricular.",
+                "La onda T muestra la misma polaridad que el complejo QRS porque tanto la despolarización como la repolarización progresan desde el endocardio hacia el epicardio.",
+                "Los miocitos endocárdicos poseen potenciales de acción más breves que los epicárdicos por mayor corriente $I_{to}$, invirtiendo el vector de repolarización respecto al QRS.",
+                "La repolarización ventricular ocurre simultáneamente en toda la pared miocárdica sin generar gradientes eléctricos, por lo que la onda T refleja actividad auricular tardía."
+            ],
+            "respuesta": 0,
+            "puntaje": 5,
+            "explicacion": "Las células epicárdicas tienen mayor densidad de canales $I_{to}$ y potenciales de acción más cortos que las endocárdicas, por lo que repolarizan primero. Al avanzar la onda de repolarización (carga negativa) de epicardio a endocardio, el dipolo resultante apunta en el mismo sentido que el QRS."
+        },
+        {
+            "id": "p6",
+            "pregunta": "En el análisis del eje eléctrico medio del complejo QRS en el plano frontal mediante las derivaciones DI y aVF, ¿qué patrón vectorial corresponde a un eje eléctrico normal?",
+            "opciones": [
+                "Un complejo QRS predominantemente negativo en DI y positivo en aVF indica una desviación del eje eléctrico medio hacia la izquierda, habitual en hipertrofia izquierda.",
+                "Un complejo QRS positivo en DI y positivo en aVF sitúa el eje eléctrico medio en el cuadrante normal entre $-30^\\circ$ y $+90^\\circ$, reflejando activación hacia abajo e izquierda.",
+                "Un complejo QRS positivo en DI y profundamente negativo en aVF y DII diagnostica una desviación extrema del eje hacia la derecha por sobrecarga del ventrículo derecho.",
+                "El eje eléctrico medio normal del complejo QRS se orienta hacia arriba y a la derecha entre $-90^\\circ$ y $-150^\\circ$, produciendo ondas R altas en las derivaciones DI y aVL."
+            ],
+            "respuesta": 1,
+            "puntaje": 4,
+            "explicacion": "La derivación DI explora el eje horizontal ($0^\\circ$, izquierda) y aVF el eje vertical inferior ($+90^\\circ$). Un complejo QRS neto positivo en ambas derivaciones ubica el vector medio en el cuadrante inferior izquierdo normal."
+        },
+        {
+            "id": "p7",
+            "pregunta": "Al interpretar los trastornos de la conducción auriculoventricular en el electrocardiograma, ¿qué hallazgo distingue un bloqueo AV de segundo grado Mobitz I de uno de tercer grado?",
+            "opciones": [
+                "El bloqueo AV de primer grado se caracteriza por ondas P bloqueadas de forma intermitente sin alargamiento previo del intervalo PR, manteniendo constante la conducción.",
+                "El bloqueo AV de segundo grado tipo Mobitz I presenta intervalos PR constantes en todos los latidos conducidos hasta que una onda P se bloquea súbitamente sin aviso.",
+                "El bloqueo AV de segundo grado Mobitz I alarga progresivamente el PR hasta bloquear una onda P, mientras el de tercer grado cursa con disociación completa entre P y QRS.",
+                "En el bloqueo AV de tercer grado cada onda P conduce hacia los ventrículos con un intervalo PR prolongado superior a $0.20\\text{ s}$, preservando la sincronía auriculoventricular."
+            ],
+            "respuesta": 2,
+            "puntaje": 5,
+            "explicacion": "En el fenómeno de Wenckebach (Mobitz I) el nodo AV se fatiga progresivamente alargando el intervalo PR hasta que una onda P no se conduce; en el bloqueo AV completo (3.er grado) ningún impulso auricular pasa al ventrículo y ambos laten independientemente."
+        },
+        {
+            "id": "p8",
+            "pregunta": "En el acoplamiento entre las curvas de función cardíaca y de retorno venoso, ¿qué efecto hemodinámico produce una venoconstricción simpática o un aumento agudo de la volemia?",
+            "opciones": [
+                "La venoconstricción simpática eleva la presión media de llenado sistémico desplazando el retorno venoso a la derecha, aumentando tanto la presión auricular como el gasto.",
+                "Un aumento aislado de la volemia desplaza la curva de retorno venoso hacia la izquierda, reduciendo la presión auricular derecha y disminuyendo el gasto cardíaco basal.",
+                "La estimulación inotrópica positiva desplaza hacia arriba la curva de función cardíaca, incrementando el gasto cardíaco a expensas de elevar la presión auricular derecha.",
+                "La vasodilatación venosa generalizada incrementa la presión media de llenado sistémico al reducir la capacitancia vascular, elevando el retorno venoso hacia la aurícula."
+            ],
+            "respuesta": 0,
+            "puntaje": 5,
+            "explicacion": "Las venas actúan como reservorio de volumen de alta capacitancia; la venoconstricción o la expansión de volumen elevan la presión media de llenado sistémico ($P_{mls}$), desplazando la curva de retorno venoso hacia la derecha y elevando el punto de equilibrio de gasto cardíaco y presión auricular derecha."
+        },
+        {
+            "id": "p9",
+            "pregunta": "Un paciente con enfermedad pulmonar crónica presenta una gasometría arterial con $pH = 7.36$, $P_aCO_2 = 60\\text{ mmHg}$ y $[HCO_3^-] = 33\\text{ mEq/L}$. ¿Qué alteración ácido-base describe estos valores?",
+            "opciones": [
+                "Corresponde a una acidosis metabólica parcialmente compensada, debido a que la elevación primaria de $P_aCO_2$ estimula la excreción renal de amonio y acidez titulable.",
+                "Representa una alcalosis metabólica crónica compensada por hipoventilación alveolar, dado que tanto el pH como el bicarbonato se sitúan por encima de su rango fisiológico.",
+                "Indica una acidosis respiratoria aguda descompensada, puesto que el riñón aún no ha iniciado la reabsorción tubular de bicarbonato ni la síntesis de glutamina proximal.",
+                "Corresponde a una acidosis respiratoria crónica compensada, donde la hipercapnia sostenida ($60\\text{ mmHg}$) indujo retención renal de $HCO_3^-$ normalizando casi el pH."
+            ],
+            "respuesta": 3,
+            "puntaje": 5,
+            "explicacion": "El $pH$ se encuentra dentro del rango normal ($7.35$–$7.45$) pero en el extremo ácido ($7.36$), acompañado de una $P_aCO_2$ muy elevada ($60\\text{ mmHg}$, trastorno respiratorio primario) y un $[HCO_3^-]$ elevado compensatoriamente ($33\\text{ mEq/L}$), perfil clásico de acidosis respiratoria crónica compensada."
+        },
+        {
+            "id": "p10",
+            "pregunta": "En los mecanismos renales de compensación ácido-base a nivel del túbulo colector, ¿qué funciones contrapuestas cumplen las células intercaladas tipo A y tipo B?",
+            "opciones": [
+                "Las células intercaladas tipo B secretan protones mediante bombas $H^+$-ATPasa apicales durante la acidosis crónica, reabsorbiendo bicarbonato por pendrina basolateral.",
+                "Las células intercaladas tipo A secretan $H^+$ formando acidez titulable ($H_2PO_4^-$) y generando nuevo $HCO_3^-$, mientras las tipo B secretan $HCO_3^-$ en alcalosis.",
+                "La excreción urinaria de fosfato monobásico ($H_2PO_4^-$) ocurre principalmente en el túbulo proximal y recupera bicarbonato filtrado sin aportar bicarbonato nuevo al plasma.",
+                "Durante la acidosis respiratoria crónica disminuye la amoniogénesis en el túbulo proximal, reduciendo la excreción de $NH_4^+$ para evitar la pérdida excesiva de nitrógeno."
+            ],
+            "respuesta": 1,
+            "puntaje": 5,
+            "explicacion": "Ante una acidosis, las células intercaladas tipo A utilizan bombas $H^+$-ATPasa y $H^+/K^+$-ATPasa apicales para excretar protones amortiguados por fosfato ($HPO_4^{2-} \\rightarrow H_2PO_4^-$) o $NH_3$, enviando nuevo $HCO_3^-$ a la sangre vía AE1 basolateral; en alcalosis, las tipo B invierten la polaridad y secretan $HCO_3^-$ vía pendrina."
+        }
+    ]
 }
 ]};
