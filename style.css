@@ -38,6 +38,13 @@ body {
     padding: 0.5em 0.25em;
     width: 100%;
 }
+.titulo-malote1 {
+    color: #d4b271;
+    text-align: center;
+    font-size: clamp(0.8rem, 3.2vw, 1rem);
+    padding: 0.5em 0.25em;
+    width: 100%;
+}
 
 /* ==========================================
    2. BARRA DE NAVEGACIÓN (SLIDE TABS)
